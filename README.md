@@ -44,23 +44,23 @@ The website focuses on clean layouts, modern typography, attractive visual eleme
 ## 📸 Screenshots
 
 ### 1. Hero Section
-
+![Hero](Screenshots/Hero.png)
 
 
 ### 2. Application Form
-
+![Application Form](Screenshots/Apply%20Form.png)
 
 
 ### 3. Contact Section
-
+![Contact](Screenshots/Contact.png)
 
 
 ### 4. Newsletter Section
-
+![Newsletter](Screenshots/Newsletter.png)
 
 
 ### 5. Testimonials Section
-
+![Testimonials](Screenshots/Testimonials%20Section.png)
 
 
 ## 📂 Project Structure
